@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/index.css">
+
+    <link rel="icon" type="image/svg+xml" href="icon.svg">
+
+    <!-- =====BOX ICONS===== -->
+    <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+
+    <title>Portfolio</title>
+</head>
+
+<body>
+    <title>Work Detail Page</title>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F2EFE4;
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        .content-container {
+            background-color: #F2EFE4;
+            border-radius: 1rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            padding: 2rem;
+            max-width: 1000px;
+            width: 100%;
+            display: flex;
+            /* Updated to flexbox */
+            flex-direction: column;
+            /* Stacks items vertically by default for mobile */
+            gap: 2rem;
+            /* Adds space between text and image */
+            align-items: center;
+        }
+
+        .text-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .image-section {
+            max-width: 600px;
+            height: auto;
+            height: auto;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .image-section img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #90101F;
+            margin-bottom: 0.5rem;
+        }
+
+        p {
+            font-size: 1.1rem;
+            color: #333;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+            text-align: left;
+        }
+
+        .card-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: #DAA67E;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 0.75rem 1rem;
+            border-radius: 9999px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .card-button:hover {
+            background-color: #90101F;
+            transform: scale(1.05);
+        }
+
+        .card-button .arrow-icon {
+            width: 16px;
+            height: 16px;
+            fill: #ffffff;
+            transition: transform 0.3s ease;
+        }
+
+        .card-button:hover .arrow-icon {
+            transform: translateX(-3px);
+        }
+
+        @media (min-width: 768px) {
+            .content-container {
+                flex-direction: row;
+                /* Arranges items in a row on larger screens */
+                text-align: left;
+            }
+
+            .text-section {
+                align-items: flex-start;
+                flex: 1;
+            }
+
+            .image-section {
+                flex: 1;
+            }
+        }
+    </style>
+    </head>
+
+    <body>
+        <div class="content-container">
+            <div class="text-section">
+                <h1>Web: Learning Portal</h1>
+                <p>
+                    This webpage was made using javascript, html and css. It's about the different courses about the
+                    School of Infocomm.
+                </p>
+                <a href="index.html#work" class="card-button">
+                    <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M20 12l-8-8-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
+                    </svg>
+                    Back to Work
+                </a>
+            </div>
+            <div class="image-section">
+                <img src="images/2_1.png" alt="Placeholder image for your project">
+            </div>
+        </div>
+        <br><br>
+        <div class="content-container">
+            <div class="text-section">
+                <h1>Web: Goodal</h1>
+                <p>
+                    A skincare website made using Adobe XD. Colours were inspired by
+                    the ingredients that were used to make their products.
+                    The design of the brand logo was done using Adobe XD.
+                </p>
+                <a href="index.html#work" class="card-button">
+                    <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M20 12l-8-8-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
+                    </svg>
+                    Back to Work
+                </a>
+            </div>
+            <div class="image-section">
+                <img src="images/3_11.png" alt="Placeholder image for your project">
+            </div>
+        </div>
+        <br><br>
+        <div class="content-container">
+            <div class="text-section">
+                <h1>App: Brain Growth</h1>
+                <p>
+                    An App that is used for those with ADHD to help go about their daily lives.
+                    This app was made using Adobe XD, with colours that help with brain development.
+                </p>
+                <a href="index.html#work" class="card-button">
+                    <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M20 12l-8-8-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
+                    </svg>
+                    Back to Work
+                </a>
+            </div>
+            <div class="image-section">
+                <img src="images/3_2.png" alt="Placeholder image for your project">
+            </div>
+        </div>
+        <br><br>
+        <div class="content-container">
+            <div class="text-section">
+                <h1>App: FlyGo</h1>
+                <p>
+                    This was a group project done with Adobe XD.
+
+                    It's an app that is used for travelling overseas with multiple user experience.
+
+                    Colour theme are choosen based on the colours that are mostly used by airlines.
+                </p>
+                <a href="index.html#work" class="card-button">
+                    <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M20 12l-8-8-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
+                    </svg>
+                    Back to Work
+                </a>
+            </div>
+            <div class="image-section">
+                <img src="images/3_3.png" alt="Placeholder image for your project">
+            </div>
+        </div>
+    </body>
+    <!--===== SCROLL REVEAL =====-->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!--===== MAIN JS =====-->
+    <script src="js/index.js"></script>
+
+</html>

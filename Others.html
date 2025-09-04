@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/index.css">
+
+    <link rel="icon" type="image/svg+xml" href="icon.svg">
+
+    <!-- =====BOX ICONS===== -->
+    <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+
+    <title>Portfolio</title>
+</head>
+
+<body>
+    <title>Work Detail Page</title>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F2EFE4;
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        .content-container {
+            background-color: #F2EFE4;
+            border-radius: 1rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            padding: 2rem;
+            max-width: 1000px;
+            width: 100%;
+            display: flex;
+            /* Updated to flexbox */
+            flex-direction: column;
+            /* Stacks items vertically by default for mobile */
+            gap: 2rem;
+            /* Adds space between text and image */
+            align-items: center;
+        }
+
+        .text-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+         .image-section {
+            /* Changed from max-width: 100% to a specific pixel value */
+            max-width: 600px; 
+            height: auto;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .image-section video {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .image-section {
+            max-width: 100%;
+            height: auto;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .image-section img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #90101F;
+            margin-bottom: 0.5rem;
+        }
+
+        p {
+            font-size: 1.1rem;
+            color: #333;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+            text-align: left;
+        }
+
+        .card-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: #DAA67E;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 0.75rem 1rem;
+            border-radius: 9999px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .card-button:hover {
+            background-color: #90101F;
+            transform: scale(1.05);
+        }
+
+        .card-button .arrow-icon {
+            width: 16px;
+            height: 16px;
+            fill: #ffffff;
+            transition: transform 0.3s ease;
+        }
+
+        .card-button:hover .arrow-icon {
+            transform: translateX(-3px);
+        }
+        /* Slideshow Styling */
+        .slideshow-container {
+            position: relative;
+            max-width: 450px;
+            height: auto;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            user-select: none;
+        }
+
+        .mySlides {
+            display: none;
+            width: 100%;
+            height: auto;
+            position: relative;
+            animation: fade 1.5s;
+        }
+
+        .mySlides img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .prev, .next {
+            cursor: pointer;
+            position: absolute;
+            top: 50%;
+            width: auto;
+            padding: 1rem;
+            margin-top: -22px;
+            color: white;
+            font-weight: bold;
+            font-size: 1.5rem;
+            transition: 0.6s ease;
+            border-radius: 0 3px 3px 0;
+            user-select: none;
+            background-color: rgba(0,0,0,0.5);
+            border: none;
+        }
+
+        .next {
+            right: 0;
+            border-radius: 3px 0 0 3px;
+        }
+
+        .prev:hover, .next:hover {
+            background-color: rgba(0,0,0,0.8);
+        }
+
+        @media (min-width: 768px) {
+            .content-container {
+                flex-direction: row;
+                /* Arranges items in a row on larger screens */
+                text-align: left;
+            }
+
+            .text-section {
+                align-items: flex-start;
+                flex: 1;
+            }
+
+            .image-section {
+                flex: 1;
+            }
+        }
+    </style>
+    </head>
+
+    <body>
+        <div class="content-container">
+            <div class="text-section">
+                <h1>VR: Escape Room</h1>
+                <p>
+                    This was a Virtual Reality Escape room where the theme that I picked was Zombie apocalypse.
+                    You would wake up situated in the bathroom and you can't leave because the door is locked. So, you 
+                    try to find the keys to open the door. When opened, player has to accomplish all the games within 
+                    the given time or else the zombie will escape and player gets eaten up. There are 3 small games to complete
+                    before finally being able to escape the room. 
+
+                </p>
+                <a href="index.html#work" class="card-button">
+                    <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M20 12l-8-8-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
+                    </svg>
+                    Back to Work
+                </a>
+            </div>
+            <div class="image-section">
+            <video controls autoplay muted>
+                <source src="images/Escape_Room.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        </div>
+        <br><br>
+         <div class="content-container">
+            <div class="text-section">
+                <h1>VR: Forensic Learning</h1>
+                <p>
+                    This was for my Final-Year Project done with my FYP team where we had to do an Virtual Reality 
+                    forensic learning experience for digital forensic students. It welcomes the player before starting the game
+                    then the player will be situated at the start of the crime scene, where they have to collect evidence and solve the crime.
+                </p>
+                <a href="index.html#work" class="card-button">
+                    <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M20 12l-8-8-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
+                    </svg>
+                    Back to Work
+                </a>
+            </div>
+            <div class="slideshow-container">
+            <div class="mySlides">
+                <img src="images/4_3.jpg" alt="Placeholder slide 1">
+            </div>
+            <div class="mySlides">
+                <img src="images/4_4.jpg" alt="Placeholder slide 2">
+            </div>
+            <div class="mySlides">
+                <img src="images/4_5.jpg" alt="Placeholder slide 3">
+            </div>
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </div>
+        </div>
+    </body>
+    <!--===== SCROLL REVEAL =====-->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!--===== MAIN JS =====-->
+    <script src="js/index.js"></script>
+
+    <script>
+        let slideIndex = 1;
+        showSlides(slideIndex);
+
+        function plusSlides(n) {
+            showSlides(slideIndex += n);
+        }
+
+        function showSlides(n) {
+            let i;
+            let slides = document.getElementsByClassName("mySlides");
+            if (n > slides.length) {slideIndex = 1}
+            if (n < 1) {slideIndex = slides.length}
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            slides[slideIndex-1].style.display = "block";
+        }
+    </script>
+
+</html>

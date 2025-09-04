@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/index.css">
+
+    <link rel="icon" type="image/svg+xml" href="icon.svg">
+
+    <!-- =====BOX ICONS===== -->
+    <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+
+    <title>Portfolio</title>
+</head>
+
+<body>
+    <title>Work Detail Page</title>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F2EFE4;
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        .content-container {
+            background-color: #F2EFE4;
+            border-radius: 1rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            padding: 2rem;
+            max-width: 1000px;
+            width: 100%;
+            display: flex;
+            /* Updated to flexbox */
+            flex-direction: column;
+            /* Stacks items vertically by default for mobile */
+            gap: 2rem;
+            /* Adds space between text and image */
+            align-items: center;
+        }
+
+        .text-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .image-section {
+            max-width: 100%;
+            height: auto;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .image-section img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #90101F;
+            margin-bottom: 0.5rem;
+        }
+
+        p {
+            font-size: 1.1rem;
+            color: #333;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+            text-align: left;
+        }
+
+        .card-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: #DAA67E;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 0.75rem 1rem;
+            border-radius: 9999px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .card-button:hover {
+            background-color: #90101F;
+            transform: scale(1.05);
+        }
+
+        .card-button .arrow-icon {
+            width: 16px;
+            height: 16px;
+            fill: #ffffff;
+            transition: transform 0.3s ease;
+        }
+
+        .card-button:hover .arrow-icon {
+            transform: translateX(-3px);
+        }
+
+        @media (min-width: 768px) {
+            .content-container {
+                flex-direction: row;
+                /* Arranges items in a row on larger screens */
+                text-align: left;
+            }
+
+            .text-section {
+                align-items: flex-start;
+                flex: 1;
+            }
+
+            .image-section {
+                flex: 1;
+            }
+        }
+    </style>
+    </head>
+
+    <body>
+        <div class="content-container">
+            <div class="text-section">
+                <h1>Poster: Bakery</h1>
+                <p>
+                    I created a poster for a "bakery" where I made use of different images that I edited using Adobe Photoshop.
+                    The whole design of the poster as well as the brand of the bakery were cfreated using Adobe Illustrator.
+                </p>
+                <a href="index.html#work" class="card-button">
+                    <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M20 12l-8-8-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
+                    </svg>
+                    Back to Work
+                </a>
+            </div>
+            <div class="image-section">
+                <img src="images/1_5.png" alt="Placeholder image for your project">
+            </div>
+        </div>
+        <br><br>
+        <div class="content-container">
+            <div class="text-section">
+                <h1>Typography: Ice-Cream</h1>
+                <p>
+                    This typography was done by Adobe Illustrator where I was inspired by 
+                    introducing my name in the shape of an Ice-Cream cone. 
+                </p>
+                <a href="index.html#work" class="card-button">
+                    <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M20 12l-8-8-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
+                    </svg>
+                    Back to Work
+                </a>
+            </div>
+            <div class="image-section">
+                <img src="images/1_2.png" alt="Placeholder image for your project">
+            </div>
+        </div>
+        <br><br>
+        <div class="content-container">
+            <div class="text-section">
+                <h1>Typography: Cactus</h1>
+                <p>
+                    I made the full list of alphabets in cactus theme. I sketched out all the alphabets first before
+                    using Adobe Illustrator and making it digtal. The colour theme is very pastel green with some brown to give it contrast.
+                </p>
+                <a href="index.html#work" class="card-button">
+                    <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M20 12l-8-8-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
+                    </svg>
+                    Back to Work
+                </a>
+            </div>
+            <div class="image-section">
+                <img src="images/1_3.png" alt="Placeholder image for your project">
+            </div>
+        </div>
+        <br><br>
+        <div class="content-container">
+            <div class="text-section">
+                <h1>Magazine: Okinawa</h1>
+                <p>
+                    This is a magazine page I created using Adobe Illustrator where I added in different design elements to fill up the 
+                    entire page and making sure it stayed tru to Japan.
+                </p>
+                <a href="index.html#work" class="card-button">
+                    <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M20 12l-8-8-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
+                    </svg>
+                    Back to Work
+                </a>
+            </div>
+            <div class="image-section">
+                <img src="images/1_4.png" alt="Placeholder image for your project">
+            </div>
+        </div>
+    </body>
+    <!--===== SCROLL REVEAL =====-->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!--===== MAIN JS =====-->
+    <script src="js/index.js"></script>
+
+</html>
